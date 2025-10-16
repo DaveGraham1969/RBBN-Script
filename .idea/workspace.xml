@@ -20,6 +20,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/KinkyJalepeno/RBBN-Scripts.git",
+    "accountId": "eab74b7b-455f-421f-99aa-5ac334cd9726"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
 }</component>
@@ -60,7 +66,7 @@
       <option name="presentableId" value="Default" />
       <updated>1760352089188</updated>
       <workItem from="1760352090193" duration="274000" />
-      <workItem from="1760595484026" duration="480000" />
+      <workItem from="1760595484026" duration="786000" />
     </task>
     <task id="LOCAL-00001" summary="Initial project start commit &amp; push">
       <option name="closed" value="true" />
@@ -70,7 +76,15 @@
       <option name="project" value="LOCAL" />
       <updated>1760595821406</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Initial project start commit &amp; push">
+      <option name="closed" value="true" />
+      <created>1760596173590</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1760596173590</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
